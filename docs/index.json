@@ -1,12 +1,12 @@
 {
- "built_at": 1796790534,
- "built_at_text": "2026-12-09 12:28",
+ "built_at": 1796892023,
+ "built_at_text": "2026-12-10 16:40",
  "stats": {
   "book": {
    "total": 5,
    "ok": 5,
    "dead": 0,
-   "items": 418
+   "items": 409
   },
   "tvbox": {
    "total": 5,
@@ -14,7 +14,7 @@
    "dead": 0,
    "items": 1110
   },
-  "last_checked": 1796790534
+  "last_checked": 1796892023
  },
  "play": {
   "keyword": "庆余年",
@@ -31,10 +31,10 @@
    "origin": "github/jwarrenrzflynn",
    "count": 814,
    "status": "ok",
-   "latency": 179,
+   "latency": 81,
    "error": "",
-   "checked_at": 1796790534,
-   "created_at": 1796790534,
+   "checked_at": 1796892023,
+   "created_at": 1796892023,
    "fail_count": 0
   },
   {
@@ -44,12 +44,12 @@
    "name": "tickmao 书源全量",
    "url": "https://raw.githubusercontent.com/tickmao/Novel/master/sources/legado/full.json",
    "origin": "github/tickmao",
-   "count": 391,
+   "count": 382,
    "status": "ok",
-   "latency": 170,
+   "latency": 99,
    "error": "",
-   "checked_at": 1796790534,
-   "created_at": 1796790534,
+   "checked_at": 1796892023,
+   "created_at": 1796892023,
    "fail_count": 0
   },
   {
@@ -61,10 +61,10 @@
    "origin": "github/qist",
    "count": 135,
    "status": "ok",
-   "latency": 131,
+   "latency": 109,
    "error": "",
-   "checked_at": 1796790534,
-   "created_at": 1796790534,
+   "checked_at": 1796892023,
+   "created_at": 1796892023,
    "fail_count": 0
   },
   {
@@ -76,10 +76,10 @@
    "origin": "github/gaotianliuyun",
    "count": 86,
    "status": "ok",
-   "latency": 140,
+   "latency": 41,
    "error": "",
-   "checked_at": 1796790534,
-   "created_at": 1796790534,
+   "checked_at": 1796892023,
+   "created_at": 1796892023,
    "fail_count": 0
   },
   {
@@ -91,10 +91,10 @@
    "origin": "github/CandyMuj",
    "count": 60,
    "status": "ok",
-   "latency": 296,
+   "latency": 67,
    "error": "",
-   "checked_at": 1796790534,
-   "created_at": 1796790534,
+   "checked_at": 1796892023,
+   "created_at": 1796892023,
    "fail_count": 0
   },
   {
@@ -106,10 +106,10 @@
    "origin": "github/XIU2/Yuedu",
    "count": 22,
    "status": "ok",
-   "latency": 118,
+   "latency": 98,
    "error": "",
-   "checked_at": 1796790534,
-   "created_at": 1796790534,
+   "checked_at": 1796892023,
+   "created_at": 1796892023,
    "fail_count": 0
   },
   {
@@ -121,10 +121,10 @@
    "origin": "github/noimank",
    "count": 15,
    "status": "ok",
-   "latency": 131,
+   "latency": 79,
    "error": "",
-   "checked_at": 1796790534,
-   "created_at": 1796790534,
+   "checked_at": 1796892023,
+   "created_at": 1796892023,
    "fail_count": 0
   },
   {
@@ -136,10 +136,10 @@
    "origin": "github/CandyMuj",
    "count": 2,
    "status": "ok",
-   "latency": 335,
+   "latency": 115,
    "error": "",
-   "checked_at": 1796790534,
-   "created_at": 1796790534,
+   "checked_at": 1796892023,
+   "created_at": 1796892023,
    "fail_count": 0
   },
   {
@@ -151,10 +151,10 @@
    "origin": "github/jiwangyihao",
    "count": 2,
    "status": "ok",
-   "latency": 168,
+   "latency": 136,
    "error": "",
-   "checked_at": 1796790534,
-   "created_at": 1796790534,
+   "checked_at": 1796892023,
+   "created_at": 1796892023,
    "fail_count": 0
   },
   {
@@ -166,13 +166,13 @@
    "origin": "github/jiwangyihao",
    "count": 1,
    "status": "ok",
-   "latency": 139,
+   "latency": 87,
    "error": "",
-   "checked_at": 1796790534,
-   "created_at": 1796790534,
+   "checked_at": 1796892023,
+   "created_at": 1796892023,
    "fail_count": 0
   }
  ],
- "book_count": 415,
+ "book_count": 406,
  "tvbox_count": 5
 }
